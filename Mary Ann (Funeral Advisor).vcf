@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//iPhone OS 27.2.1//EN
+N:(Funeral Advisor);Mary Ann;;;
+FN:Mary Ann (Funeral Advisor)
+ORG:Clairty Funeral Services;
+EMAIL;type=INTERNET;type=HOME;type=pref:me_anpoppins@telus.net
+TEL;type=CELL;type=VOICE;type=pref:6049866268
+item1.ADR;type=pref:;;#530 - 6378 Silver Ave;Burnaby;BC;;Canada
+item1.X-ABLabel:Funeral Office
+item1.X-ABADR:ca
+NOTE:For immediate urgent needs\, contact out 24/7 line at 778-297-1742 and mention you were referred by your agent "Mary Ann".
+END:VCARD
